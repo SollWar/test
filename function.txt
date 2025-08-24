@@ -1,0 +1,9 @@
+function FindProxyForURL(url, host) {
+    // Если домен заканчивается на .ru — идём напрямую
+    if (shExpMatch(host, "*.ru")) {
+        return "DIRECT";
+    }
+
+    // Всё остальное через прокси
+    return "PROXY xr.ed4m.ru:44506";
+}
